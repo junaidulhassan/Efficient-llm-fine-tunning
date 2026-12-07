@@ -1,0 +1,42 @@
+# --- Model weights (too large for git; share adapters on the Hugging Face Hub instead) ---
+models/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# --- Dataset (downloaded from the Hugging Face Hub by the notebook if missing) ---
+data/*.parquet
+data/*.csv
+data/*.jsonl
+
+# --- Training artifacts and caches ---
+outputs/
+checkpoints/
+unsloth_compiled_cache/
+wandb/
+runs/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Secrets ---
+.env
+*.env
+.huggingface/
+
+# --- Editors and OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

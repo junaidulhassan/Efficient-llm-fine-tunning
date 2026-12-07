@@ -1,0 +1,22 @@
+# Versions this project was developed and tested with (Python 3.12, CUDA 13.0, Linux).
+# Install PyTorch with CUDA support first, following https://pytorch.org/get-started/locally/
+torch==2.14.0
+
+# Fine-tuning
+unsloth==2026.12.4
+unsloth_zoo==2026.12.3
+transformers==5.12.1
+peft==0.22.0
+trl==1.15.0
+bitsandbytes==0.50.2
+accelerate==1.15.0
+datasets==4.8.5
+
+# Data, evaluation and charts
+pandas==3.0.3
+pyarrow==22.0.0
+sentence-transformers==5.6.0
+matplotlib==3.10.8
+
+# Jupyter kernel for the notebook
+ipykernel==7.3.0
